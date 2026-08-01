@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://kit.fontawesome.com/dc2bd6492d.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+
+    <title>Butikk</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="title">legg til produkt i butikk</h2>
+      <form id="productForm">
+        <label for="productName"
+          >Navn:
+          <input
+            type="text"
+            name="produktNavn"
+            placeholder="Skrive produkt navne"
+            id="produktNavn"
+        /></label>
+        <label for="produktBilde"
+          >Bilde:
+          <input
+            type="text"
+            name="produktBilde"
+            placeholder="Skrive produkt bilde url"
+            id="produktBilde"
+        /></label>
+        <label for="produktPris"
+          >Pris:
+          <input
+            type="number"
+            name="produktPris"
+            placeholder="Skrive produkt pris"
+            id="produktPris"
+        /></label>
+        <label for="produktBeskriv">Om Produkt:</label>
+        <textarea
+          rows="5"
+          name="produktBeskriv"
+          placeholder="Produkt beskrivelse"
+          id="produktBeskriv"
+        ></textarea>
+        <button type="submit" class="btn">Add</button>
+      </form>
+
+      <div class="line"></div>
+      <div class="products">
+        <div class="product">
+            <i class="fa-regular fa-circle-xmark delete"></i>
+          <img
+            src="https://th.bing.com/th/id/OIP.-gk9QAN2RafOzkQZPIrk0wHaFS?w=237&h=180&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3"
+            alt=""
+          />
+          <h2>Bedroom Set</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. In, cumque
+            quos sed ex quo tempora voluptatibus ipsa architecto fugit officiis
+            distinctio vitae odit possimus doloremque qui dolor, placeat nobis
+            praesentium?
+          </p>
+          <div class="line1"></div>
+          <div class="handle"><h2>2500<span>kr</span></h2>
+          <i class="fa-solid fa-cart-shopping buy"></i></div>
+          
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
